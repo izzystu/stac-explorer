@@ -1,0 +1,11 @@
+name: stac-explorer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - rasterio
+  - gdal
+  - proj
+  - pip
+  - pip:
+    - -e ./backend
